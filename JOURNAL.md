@@ -44,15 +44,15 @@ I finished up the part that I started yesterday and started with a new one. Both
 ## December 25, 2026: First assembly in CAD
 I modelled the rest of the parts from the MOJO that I want to reuse except for the motors because I don't know how I should model them and the middle sled which I couldn't disassemble since its glued. After I spent way too much time with the parts and measuring everything so that the final model looks somewhat like the original. I had around 4 hours just for the last parts and another hour and a half just for aligning everything and the parts are still not connected. I'm still very happy with the result of today since it looks very much like the actual thing and all of the measurements are correct. I want to improve my CAD speed since i spent way too much time on what looks like very little. 
  
-![Fusion assembly](bilder/Bildschirmfoto 2026-12-25 um 16.30.42)
-![Fusion assembly](bilder/Bildschirmfoto 2026-12-25 um 16.31.11)
-![Fusion assembly](bilder/Bildschirmfoto 2026-12-25 um 16.31.02)
+![Fusion assembly](bilder/render.jpg)
+![Fusion assembly](bilder/stange.jpg)
+![Fusion assembly](bilder/stangen.jpg)
 
 **Total time spent: 5h 45min**
 
 ## December 27, 2026: Major changes to the project.
 Whilst modelling i came to the realisation that I should not reuse the parts of my old Stratasys MOJO but rather reuse the design since those are already proven. Therefore I will finish up the rest of my new design with some improvements to it. The target stays the same, to build a new printer but now with improved designs and possibly faster and better prints. I also finished up most of the mechanism which I want to scale up to my measurements in CAD. This took me a lot less time since I decided to add a lot less detail.
 
-![Bild](bilder/Eingesetzt 27. 12. 2026, um 16.57.54.jpg)
+![Bild](bilder/finmitsled.jpg)
 
 **Total time spent: 1h 20min**
