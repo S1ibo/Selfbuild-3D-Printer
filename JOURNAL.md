@@ -3,7 +3,7 @@ title: "Free the MOJO"
 github: "https://github.com/S1ibo/Free-the-MOJO"
 description: "Building a new 3D printer from an Old Stratasys MOJO"
 created_at: "2026-12-22"
-total_time: "19h 30min"
+total_time: "24h 30min"
 ---
 
 ## December 22, 2026: Disassembly of the Printer
@@ -58,8 +58,22 @@ Whilst modelling I came to the realisation that I should not reuse the parts of 
 **Total time spent: 1h 20min**
 
 ## December 28, 2026: Getting closer to the final design
-Today I made a lot of progress in the CAD since I adapted the measurements from my original printer to those I want to reach. I also decided to use only one belt instead of two and simplify the profiles to make it more affordable to CNC. This makes it easier to model in CAD and is in everything except precision in high-speed applications more practical and suitable for me. Since it only uses one height instead of two, it’s more simple. Then I decided upon the print bed measurements and found 310x310mm the most practical one. Today I made a lot of progress with the CAD and I'm almost finished with the mechanism so that I only need to import all of the electronics into the file and then I'm finally finished with the CAD. I hope that I'll be finished by the end of 2026. Another decision I made was, that I chose to not heat the Printing plate itself since it would mean a lot more work with almost the same output for me, since I don't want to print with PA nor PC etc. I felt very productive today and I made a lot of progress in the CAD. I'm at a point where I can confidently say that I'm okay at CAD and that made me happy. I want to improve my focus for the next days since I got very easily distracted after three hours of straight CAD. 
+Today I made a lot of progress in the CAD since I adapted the measurements from my original printer to those I want to reach. I also decided to use only one belt instead of two and simplify the profiles to make it more affordable to CNC. This makes it easier to model in CAD and is in everything except precision in high-speed applications more practical and suitable for me. Since it only uses one height instead of two, it’s more simple. Then I decided upon the print bed measurements and found 310x310mm the most practical one. Today I made a lot of progress with the CAD and I'm almost finished with the mechanism so that I only need to import all of the electronics into the file and then I'm finally finished with the CAD. I hope that I'll be finished with the CAD by the end of 2026. Another decision I made was, that I chose to not heat the Printing plate itself since it would mean a lot more work with almost the same output for me, since I don't want to print with PA nor PC etc. I felt very productive today and I made a lot of progress in the CAD. I'm at a point where I can confidently say that I'm okay at CAD and that made me happy. I want to improve my focus for the next days since I got very easily distracted after three hours of straight CAD. 
 
 ![Bild](bilder/allesausserelektroundriemen.jpg)
 
 **Total time spend: 3h 30min
+
+## December 29, 2026: Motors, Belt and Printhead progress
+Today I made a lot of progress on the frame and the print head. I corrected the frame after accidentally making it too wide, and modelled the front bar as one piece. I also repaired and shortened the right guide rod. Both sides of the sled now have 12 mm holes for the slide bearings, and I increased the X rods from 6 mm to 8 mm. I added three motors with wheels and mounting plates, with 23 mm center holes. I also joined the cut spindle back together and added a hole for it in the middle plate. The six rollers are in place, and I adjusted their pins to 5 mm. I modelled the belt with an opening at the front of the print head. The print head is now 60 mm wide, and I removed the old webs from the MOJO design. I added holes for the rods, the hotend and the clamping screw, then connected two belt clamps to the head. I also inserted the V6 hotend and the BMG. I decided to use an E3D V6 because it is cheaper. The slide bearings will not be included in the demo model since that would make a lot more work for me. 
+![](bilder/1-motoren-und-spindel.png)
+![Riemen](bilder/2-riemen-von-oben.png)
+![riemenklemmen](bilder/3-riemenklemmen.png)
+![hotend](bilder/4-hotend.png)
+![zwischenresult render](bilder/5-ganzer-drucker.png)
+
+** Total time spend 5h
+
+## December 29, 2026: Second part.
+I described everything I did already in the first journal entry of today. I need to do two since the given limit by #fabircate is that a journal entry may only cover 5 hours of work and i worked for 6 hours and 30 minutes. Those were very productive hours since I got to finish a lot of things so that my goal of closing the CAD by the end of 2026 just got a lot more realistic. As a picture I chose the rendering of todays work because I'm very proud of it.
+[zwischenresultrender](bilder/rendermotoren)
