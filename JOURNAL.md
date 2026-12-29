@@ -3,7 +3,7 @@ title: "Free the MOJO"
 github: "https://github.com/S1ibo/Free-the-MOJO"
 description: "Building a new 3D printer from an Old Stratasys MOJO"
 created_at: "2026-12-22"
-total_time: "16h 00min"
+total_time: "19h 30min"
 ---
 
 ## December 22, 2026: Disassembly of the Printer
@@ -51,8 +51,15 @@ I modelled the rest of the parts from the MOJO that I want to reuse except for t
 **Total time spent: 5h 45min**
 
 ## December 27, 2026: Major changes to the project.
-Whilst modelling i came to the realisation that I should not reuse the parts of my old Stratasys MOJO but rather reuse the design since those are already proven. Therefore I will finish up the rest of my new design with some improvements to it. The target stays the same, to build a new printer but now with improved designs and possibly faster and better prints. I also finished up most of the mechanism which I want to scale up to my measurements in CAD. This took me a lot less time since I decided to add a lot less detail.
+Whilst modelling I came to the realisation that I should not reuse the parts of my old Stratasys MOJO but rather reuse the design since those are already proven. Therefore I will finish up the rest of my new design with some improvements to it. The target stays the same, to build a new printer but now with improved designs and possibly faster and better prints. I also finished up most of the mechanism which I want to scale up to my measurements in CAD. This took me a lot less time since I decided to add a lot less detail.
 
 ![Bild](bilder/finmitsled.jpg)
 
 **Total time spent: 1h 20min**
+
+## December 28, 2026: Getting closer to the final design
+Today I made a lot of progress in the CAD since I adapted the measurements from my original printer to those I want to reach. I also decided to use only one belt instead of two and simplify the profiles to make it more affordable to CNC. This makes it easier to model in CAD and is in everything except precision in high-speed applications more practical and suitable for me. Since it only uses one height instead of two, it’s more simple. Then I decided upon the print bed measurements and found 310x310mm the most practical one. Today I made a lot of progress with the CAD and I'm almost finished with the mechanism so that I only need to import all of the electronics into the file and then I'm finally finished with the CAD. I hope that I'll be finished by the end of 2026. Another decision I made was, that I chose to not heat the Printing plate itself since it would mean a lot more work with almost the same output for me, since I don't want to print with PA nor PC etc. I felt very productive today and I made a lot of progress in the CAD. I'm at a point where I can confidently say that I'm okay at CAD and that made me happy. I want to improve my focus for the next days since I got very easily distracted after three hours of straight CAD. 
+
+![Bild](bilder/allesausserelektroundriemen.jpg)
+
+**Total time spend: 3h 30min
