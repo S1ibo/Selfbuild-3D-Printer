@@ -3,7 +3,7 @@ title: "Free the MOJO"
 github: "https://github.com/S1ibo/Free-the-MOJO"
 description: "Building a new 3D printer from an Old Stratasys MOJO"
 created_at: "2026-12-22"
-total_time: "24h 30min"
+total_time: "26h 0min"
 ---
 
 ## December 22, 2026: Disassembly of the Printer
@@ -62,7 +62,7 @@ Today I made a lot of progress in the CAD since I adapted the measurements from 
 
 ![Bild](bilder/allesausserelektroundriemen.jpg)
 
-**Total time spend: 3h 30min
+** Total time spend: 3h 30min **
 
 ## December 29, 2026: Motors, Belt and Printhead progress
 Today I made a lot of progress on the frame and the print head. I corrected the frame after accidentally making it too wide, and modelled the front bar as one piece. I also repaired and shortened the right guide rod. Both sides of the sled now have 12 mm holes for the slide bearings, and I increased the X rods from 6 mm to 8 mm. I added three motors with wheels and mounting plates, with 23 mm center holes. I also joined the cut spindle back together and added a hole for it in the middle plate. The six rollers are in place, and I adjusted their pins to 5 mm. I modelled the belt with an opening at the front of the print head. The print head is now 60 mm wide, and I removed the old webs from the MOJO design. I added holes for the rods, the hotend and the clamping screw, then connected two belt clamps to the head. I also inserted the V6 hotend and the BMG. I decided to use an E3D V6 because it is cheaper. The slide bearings will not be included in the demo model since that would make a lot more work for me. 
@@ -72,8 +72,10 @@ Today I made a lot of progress on the frame and the print head. I corrected the 
 ![hotend](bilder/4-hotend.png)
 ![zwischenresult render](bilder/5-ganzer-drucker.png)
 
-** Total time spend 5h
+** Total time spend 5h **
 
 ## December 29, 2026: Second part.
 I described everything I did already in the first journal entry of today. I need to do two since the given limit by #fabircate is that a journal entry may only cover 5 hours of work and i worked for 6 hours and 30 minutes. Those were very productive hours since I got to finish a lot of things so that my goal of closing the CAD by the end of 2026 just got a lot more realistic. As a picture I chose the rendering of todays work because I'm very proud of it.
 [zwischenresultrender](bilder/rendermotoren)
+
+** Total time spend 1h 30min **
