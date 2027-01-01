@@ -1,9 +1,9 @@
 ---
 title: "Free the MOJO"
 github: "https://github.com/S1ibo/Free-the-MOJO"
-description: "Building a new 3D printer from an Old Stratasys MOJO"
+description: "Building a new 3D printer from scratch shilst using some parts from an old Stratasys MOJO printer"
 created_at: "2026-12-22"
-total_time: "29h 30min"
+total_time: "36h 10min"
 ---
 
 ## December 22, 2026: Disassembly of the Printer
@@ -97,3 +97,22 @@ Today I finished my CAD by importing the electronic components into the model. N
 ![Stahlprofile](bilder/30-montageschiene.jpg)
 
 **Total time spent: 3h 30min**
+
+## January 1, 2027: BOM almost finished.
+Today I modelled the print head from scratch because it needs to be remade by CNC. I remade the holding plate, the print head and the clamp for the belt. I also measured the strut from the sled. I also found out that the MOJO used a GT2 belt, therefore I can reuse a lot of the belt-related parts. Most importantly, I started my BOM and made a lot of progress with it. I already have the quote for all of the CNC parts. This was simpler than I initially thought. But not everything went well today, since I had to remeasure the Z-axis parts because there were some mistakes in them.
+
+![Print head](bilder/01-druckkopf-teil.png)
+![Front beam](bilder/01-balken-vorne.png)
+
+**Total time spent: 4h 40min**
+
+## January 1, 2027: No new power supply.
+I changed the old parts in the CAD for the new ones I modelled today, since those are simpler and more affordable for the CNC. I decided to power the whole printer with my old 12V power supply because I already own it and it's still good. It also makes the whole build cheaper whilst only making the movements slower where the extruder is passive anyway. Now I'll finish up my BOM and then the circuit diagram. After that I will finish up my README and simultaneously search for someone to peer review the project.
+
+![Whole printer](bilder/01-ganzer-drucker.png)
+![Print head assembly](bilder/01-druckkopf.png)
+![Z-axis](bilder/01-z-achse.png)
+![Electronics](bilder/01-elektronik-hinten.png)
+![Power supply](bilder/01-mojo-netzteil.jpg)
+
+**Total time spent: 2h**
