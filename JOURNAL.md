@@ -3,7 +3,7 @@ title: "Free the MOJO"
 github: "https://github.com/S1ibo/Free-the-MOJO"
 description: "Building a new 3D printer from scratch shilst using some parts from an old Stratasys MOJO printer"
 created_at: "2026-12-22"
-total_time: "36h 10min"
+total_time: "43h 25min"
 ---
 
 ## December 22, 2026: Disassembly of the Printer
@@ -98,6 +98,12 @@ Today I finished my CAD by importing the electronic components into the model. N
 
 **Total time spent: 3h 30min**
 
+## December 31, 2026: First CNC quotes.
+I put my CAD models into JLCNC to get a first quote on the princes for everything I wanted to CNC. I was suprised by the prices since I thought they would be higher and the shipping would be cheaper. Based upon that I can start with my BOM and budget. 
+
+![CNC Teil](bilder/31-balken.png)
+
+**Total time spent: 1h
 ## January 1, 2027: BOM almost finished.
 Today I modelled the print head from scratch because it needs to be remade by CNC. I remade the holding plate, the print head and the clamp for the belt. I also measured the strut from the sled. I also found out that the MOJO used a GT2 belt, therefore I can reuse a lot of the belt-related parts. Most importantly, I started my BOM and made a lot of progress with it. I already have the quote for all of the CNC parts. This was simpler than I initially thought. But not everything went well today, since I had to remeasure the Z-axis parts because there were some mistakes in them.
 
@@ -116,3 +122,15 @@ I changed the old parts in the CAD for the new ones I modelled today, since thos
 ![Power supply](bilder/01-mojo-netzteil.jpg)
 
 **Total time spent: 2h**
+
+## January 2, 2027: Finished BOM and edited to printer.cfg
+Today I finished the BOM so I'm a step closer to submitting my design since my budget is finished. I looked most of the parts up on Aliexpress because of the cheap prices and past personal experience. Most of the other parts are either from JNCCNC because of the CNC machining. I also modified the printer.cfg with the help of AI since I didn't know what to change. I only used AI to help me say which variable had to be changed.
+![BOM](bilder/bom.jpg)
+
+**Total time spent: 4h**
+
+## January 2, 2027: Finished the wiring diagram
+I did the wiring diagram. It was a rough start since I didn't know what to do and how I should do that but after some research I got the hang of it relatively quickly. I know that it is not the cleanest diagram but I hope that it's still readable. The wiring diagram was not very demanding but still an important task. All in all I'm very happy with how it turned out but the CAD was more enjoyable.
+![wiringdiagram](bilder/wiringdrawio.png)
+
+**Total time spent: 2h 15min
