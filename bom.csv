@@ -1,41 +1,44 @@
 Part,Purpose,Qty,Unit_price_USD,Total_USD,Link,Note
-Front beam balken_vorne (CNC aluminum 6061),"Frame, holds guide rods and Z rods",1,29.69,29.69,https://jlccnc.com/cnc-machining-quote,JLC cart price
-Rear beam balken_unten (CNC aluminum 6061),"Frame, holds guide rods and idlers",1,29.15,29.15,https://jlccnc.com/cnc-machining-quote,JLC cart price
-Print head block druckkopf_cnc (CNC aluminum 6061),Holds hotend and bushings,1,24.76,24.76,https://jlccnc.com/cnc-machining-quote,JLC cart price
-Motor mounting plate halteplatte (CNC aluminum 6061),Holds extruder and its motor,1,22.25,22.25,https://jlccnc.com/cnc-machining-quote,JLC cart price
-Belt clamp block riemenklotz (CNC aluminum 6061),Fixes the belt to the print head,2,12.21,24.42,https://jlccnc.com/cnc-machining-quote,JLC cart price
-Linear shaft 10 mm x 525 mm g6 (BACA-M1W-D10-L525),Y guide rods,2,3.12,6.24,https://jlcmc.com,JLC cart price
-Linear shaft 8 mm x 410 mm g6 (BACA-M1W-D8-L410),X guide rods,2,1.69,3.38,https://jlcmc.com,JLC cart price
-Linear shaft 12 mm x 406 mm g6 (BACA-M1W-D12-L406),X stiffening rod,1,2.09,2.09,https://jlcmc.com,JLC cart price
-Oil-free bushing 10 mm (BWYL-Z-d10-L15),Bearings for 10 mm rods,6,0.12,0.69,https://jlcmc.com,JLC cart price
-Oil-free bushing 8 mm (BWYL-Z-d8-L15),Bearings for print head,4,0.11,0.42,https://jlcmc.com,JLC cart price
-Shipping JLC (UPS),Shipping,1,69.02,69.02,https://jlccnc.com/cnc-machining-quote,"Estimate, read at checkout again"
-MKS Monster8 V2 with TMC2209 drivers,Mainboard and motor drivers,1,63.04,63.04,https://de.aliexpress.com/item/1005012273621133.html,"Variant ""Monster8 V2.0 2209"", check number of drivers (min. 4)"
+Front beam balken_vorne (CNC aluminum 6061),"Frame, holds guide rods and Z rods",1,29.69,29.69,https://jlccnc.com/cnc-machining-quote,Custom part
+Rear beam balken_unten (CNC aluminum 6061),"Frame, holds guide rods and idlers",1,29.15,29.15,https://jlccnc.com/cnc-machining-quote,Custom part
+Print head block druckkopf_cnc (CNC aluminum 6061),Holds hotend and bushings,1,24.76,24.76,https://jlccnc.com/cnc-machining-quote,Custom part
+Motor mounting plate halteplatte (CNC aluminum 6061),Holds extruder and its motor,1,22.25,22.25,https://jlccnc.com/cnc-machining-quote,Custom part
+Belt clamp block riemenklotz (CNC aluminum 6061),Fixes the belt to the print head,2,12.21,24.42,https://jlccnc.com/cnc-machining-quote,Custom part
+Linear shaft 10 mm x 525 mm g6 (BACA-M1W-D10-L525),Y guide rods,2,3.12,6.24,https://jlcmc.com/product/s/B08/BACA/linear-shaft-solid-straight-g6-tolerance,
+Linear shaft 8 mm x 410 mm g6 (BACA-M1W-D8-L410),X guide rods,2,1.69,3.38,https://jlcmc.com/product/s/B08/BACA/linear-shaft-solid-straight-g6-tolerance,
+Linear shaft 12 mm x 406 mm g6 (BACA-M1W-D12-L406),X stiffening rod,1,2.09,2.09,https://jlcmc.com/product/s/B08/BACA/linear-shaft-solid-straight-g6-tolerance,
+Oil-free bushing 10 mm (BWYL-Z-d10-L15),Bearings for 10 mm rods,6,0.115,0.69,https://jlcmc.com/product/s/B01/BWYL/oil-free-bushing-composite-layer-straight-column-with-shoulder,
+Oil-free bushing 8 mm (BWYL-Z-d8-L15),Bearings for print head,4,0.105,0.42,https://jlcmc.com/product/s/B01/BWYL/oil-free-bushing-composite-layer-straight-column-with-shoulder,
+MKS Monster8 V2.0 with TMC2209 drivers,Mainboard and motor drivers,1,63.04,63.04,https://de.aliexpress.com/item/1005012273621133.html,"Variant Monster8 V2.0 2209, 8 drivers included"
 Raspberry Pi Zero 2 W (with header),Runs Klipper,1,42.18,42.18,https://www.digitec.ch/de/s1/product/raspberry-pi-zero-2-w-entwicklungsboard-kit-47938039,
+microSD card 32 GB (Intenso Class 10),Operating system for the Pi,1,11.77,11.77,https://www.digitec.ch/de/s1/product/intenso-microsd-class-10-32-gb-microsdhc-u1-speicherkarte-8396356,
 NEMA17 stepper motor 48 mm 2 A (17HE19-2004S),Motors for X/Y and Z,3,14.62,43.86,https://de.aliexpress.com/item/4000408723764.html,
-Shipping NEMA17 motors,Shipping,1,6.56,6.56,https://de.aliexpress.com/item/4000408723764.html,Shown for 1 motor
 NEMA17 pancake motor 23 mm 1 A (17HE08-1004S),Extruder motor,1,9.05,9.05,https://de.aliexpress.com/item/1005004708155105.html,
-Shipping pancake motor,Shipping,1,10.88,10.88,https://de.aliexpress.com/item/1005004708155105.html,
-BMG dual drive extruder (clone),Pushes the filament,1,10.44,10.44,https://de.aliexpress.com/item/1005006673827672.html,Check: right-hand version as in CAD
-"E3D V6 hotend kit 12 V, 1.75 mm (clone)",Melts the filament,1,8.04,8.04,https://de.aliexpress.com/item/32973717918.html,Variant 12V; check heater and thermistor included
+BMG dual drive extruder (clone),Pushes the filament,1,10.44,10.44,https://de.aliexpress.com/item/1005006673827672.html,
+"E3D V6 hotend kit 12 V, 1.75 mm (clone)",Melts the filament,1,8.04,8.04,https://de.aliexpress.com/item/32973717918.html,Variant 12V
 Radial fan 5015 12 V,Part cooling,1,6.31,6.31,https://de.aliexpress.com/item/4001086807754.html,Variant 12V ball bearing 2PIN
 Mechanical endstops (3 pcs),"Home position X, Y, Z",1,4.25,4.25,https://de.aliexpress.com/item/1005010502837975.html,Variant 3PCS
-LIS2DW12 accelerometer,Input shaping,1,5.36,5.36,https://de.aliexpress.com/item/1005013106842132.html,Price to confirm
-"GT2 belt 6 mm, 5 m",X/Y drive,1,3.73,3.73,https://de.aliexpress.com/item/1005008704359565.html,Price to confirm (5 m variant)
-PEI spring steel sheet 310 x 310 mm,Print surface,1,18.83,18.83,https://de.aliexpress.com/item/1005007818963832.html,
-MOSFET module 25 A,"Switches the chamber heater, one per element",2,2.82,5.64,https://de.aliexpress.com/item/1005010205179617.html,Price to confirm
-Thermal fuses 15 A,"Safety cut-off chamber heater, one per element",2,1.12,2.24,https://de.aliexpress.com/item/1005009345938308.html,"Price to confirm (15 A variant), temperature to choose"
-microSD card 32 GB (Intenso Class 10),Operating system for the Pi,1,11.77,11.77,https://www.digitec.ch/de/s1/product/intenso-microsd-class-10-32-gb-microsdhc-u1-speicherkarte-8396356,
-Blade fuse holder,Protects mainboard and both heater elements,3,7.20,21.60,https://www.digitec.ch/de/s1/product/swaytronic-sicherungshalter-zubehoer-stromerzeuger-17830380,"Check fuses: 10 A for mainboard, 15 A per heater element"
-Wires,Wiring,,0.00,0.00,,Already owned
-"Rock wool insulation, about 1 m2",Insulates the chamber,,,,,"MISSING: look for a leftover piece, shops sell full packs"
-GT2 pulleys and idlers,X/Y drive,,0.00,0.00,,Already owned
-Motor to spindle coupling,Z drive,1,0.00,0.00,,Already owned
-Screws,Assembly,,0.00,0.00,,Already owned
-"Z spindle, Z rods, bed block and arms",Z axis,1,0.00,0.00,,Recycled from Stratasys Mojo
-Carriage side parts,X axis,2,0.00,0.00,,Recycled from Stratasys Mojo
-Chamber heater with sensor,Heats the chamber,1,0.00,0.00,,Recycled from Stratasys Mojo
-"Power supply Cooler Master RS-650-ACAA-D3 (12 V 52 A, 5 V 25 A)",Power for the whole printer,1,0.00,0.00,,Recycled from Stratasys Mojo
-Perforated mounting rail 2.4 m,Joins the frame,1,0.00,0.00,,Already owned
-Small fans,Hotend and electronics cooling,,0.00,0.00,,Already owned
-TOTAL,,,,485.89,,1 CHF = 1.143 USD (1 Jan 2027); without import tax
+ADXL345 accelerometer (GY-291),Input shaping,1,4.35,4.35,https://de.aliexpress.com/item/1005006861300476.html,
+"GT2 belt 6 mm, 5 m",X/Y drive,1,5.25,5.25,https://de.aliexpress.com/item/1005008704359565.html,Variant 5M
+PEI spring steel sheet 310 x 310 mm,Print surface,1,18.83,18.83,https://de.aliexpress.com/item/1005007818963832.html,Variant Golden PEI no base
+MOSFET module 25 A,"Switches the chamber heater, one per element",2,2.82,5.64,https://de.aliexpress.com/item/1005010205179617.html,
+"Thermal fuses 15 A, 130 °C (pack of 5)","Safety cut-off chamber heater, one per element",1,1.84,1.84,https://de.aliexpress.com/item/1005009345938308.html,Variant 5pcs 130C and 15A 250V
+"Blade fuse holder with fuse, 14 AWG",Protects mainboard and both heater elements,3,3.10,9.30,https://de.aliexpress.com/item/1005005932924132.html,"Variant 14awg small, 1x 10 A and 2x 15 A"
+Shipping JLC (UPS),Shipping,1,69.02,69.02,https://jlccnc.com/cnc-machining-quote,Estimate from the JLC cart
+Shipping NEMA17 motors,Shipping,1,16.20,16.20,https://de.aliexpress.com/item/4000408723764.html,
+Shipping pancake motor,Shipping,1,10.88,10.88,https://de.aliexpress.com/item/1005004708155105.html,
+Shipping Digitec,Shipping,1,5.60,5.60,https://www.digitec.ch/en/wiki/556,
+"Steel bed plate under the PEI sheet, 2 mm",Carries the print surface,1,0,0,,Self-funded
+USB OTG adapter Micro-USB to USB-A,Connects the Raspberry Pi to the mainboard,1,0,0,,Already owned
+Clips for the print surface (made from paper clips),Hold the PEI sheet on the bed,4,0,0,,Already owned
+Wires,Wiring,,0,0,,Already owned
+GT2 pulleys and idlers,X/Y drive,,0,0,,Already owned
+Motor to spindle coupling,Z drive,1,0,0,,Already owned
+Screws,Assembly,,0,0,,Already owned
+Perforated mounting rail 2.4 m,Joins the frame,1,0,0,,Already owned
+Small fans,Hotend and electronics cooling,,0,0,,Already owned
+"Z spindle, Z rods, bed block and arms",Z axis,1,0,0,,Recycled from Stratasys Mojo
+Carriage side parts,X axis,2,0,0,,Recycled from Stratasys Mojo
+Chamber heater with sensor,Heats the chamber,1,0,0,,Recycled from Stratasys Mojo
+"Power supply Cooler Master RS-650-ACAA-D3 (12 V 52 A, 5 V 25 A)",Power for the whole printer,1,0,0,,Recycled from Stratasys Mojo
+TOTAL incl. shipping,,,,488.94,,
