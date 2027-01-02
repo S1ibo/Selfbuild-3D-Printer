@@ -149,7 +149,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="W7Ma_t7PsCHLh33CquwW-57" connectable="0" parent="W7Ma_t7PsCHLh33CquwW-37" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="HE2 Controlsignal" vertex="1">
+        <mxCell id="W7Ma_t7PsCHLh33CquwW-57" connectable="0" parent="W7Ma_t7PsCHLh33CquwW-37" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="HE1 Controlsignal" vertex="1">
           <mxGeometry relative="1" x="0.706" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
